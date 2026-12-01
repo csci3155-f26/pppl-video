@@ -5,7 +5,7 @@
 
 [README.md]: README.md
 
-For the mini-project, you will develop a video/screencast tutorial with a team of three. The final deliverables for the mini-project will be
+For the mini-project, you will develop a video/screencast tutorial with a team of two-three. The final deliverables for the mini-project will be
 
 1. A project repo with a [README.md] project page.
 2. Code and other materials for someone to follow your video/screencast linked and described in your [README.md].
